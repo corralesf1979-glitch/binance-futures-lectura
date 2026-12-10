@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "binance-futures-lectura",
+  "description": "Lectura pública (sin clave, solo lectura) de Binance USDⓈ-M Futures para BTCUSDT y ETHUSDT: snapshot, OI histórico, posicionamiento, flujo agresor y muros del libro.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Fernando Corrales"
+  },
+  "license": "MIT",
+  "keywords": [
+    "binance",
+    "futures",
+    "btc",
+    "eth",
+    "open-interest",
+    "funding",
+    "mcp"
+  ],
+  "repository": "https://github.com/corralesf1979-glitch/binance-futures-lectura"
+}
